@@ -1,0 +1,19 @@
+/* Estilos personalizados para el navbar */
+.mat-toolbar {
+  background-color: #3f51b5 !important; /* Color primario personalizado */
+  color: white !important;
+}
+
+/* Asegurar que los botones se vean bien */
+.mat-toolbar button {
+  color: white;
+}
+
+.mat-toolbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.mat-toolbar a:hover {
+  opacity: 0.8;
+}
